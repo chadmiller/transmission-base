@@ -4,7 +4,7 @@
 # -----------------------------------------------------------------------------
 # Build arguments (override at build time to retarget versions)
 # -----------------------------------------------------------------------------
-ARG UBUNTU_VERSION=26.04.1
+ARG UBUNTU_VERSION=26.04
 ARG TRANSMISSION_VERSION=4.1.5
 # From https://transmissionbt.com/download — bump together with TRANSMISSION_VERSION.
 ARG TRANSMISSION_SHA256=187b86e72850fad36d0cc29ec8a7e7983668c497c674c09247be881efe386105
